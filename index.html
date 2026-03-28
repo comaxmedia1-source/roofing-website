@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <title>Perth Elite Roofing | Trusted Local Specialists - 20+ Years Experience</title>
+    <meta name="description" content="Perth's premier roofing specialists. From Colorbond installations to heritage tile restorations. Get your free quote today." />
+    
+    <!-- Using Tailwind for the "Stunning" UI logic found in the source -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --perth-blue: #004AAD;
+            --perth-gold: #FFB800;
+            --slate-charcoal: #2D2D2D;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAFA;
+            color: var(--slate-charcoal);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1635424710928-0544e8512eae?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .animate-blur-up {
+            animation: blurUp 0.8s ease-out forwards;
+        }
+
+        @keyframes blurUp {
+            from { opacity: 0; filter: blur(20px); transform: translateY(20px); }
+            to { opacity: 1; filter: blur(0); transform: translateY(0); }
+        }
+
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .service-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Sticky Header -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-header">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="bg-blue-700 p-2 rounded-lg text-white">
+                    <i class="fas fa-home-alt fa-lg"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tighter uppercase">Perth Elite <span class="text-blue-700">Roofing</span></span>
+            </div>
+            
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm uppercase tracking-wider">
+                <a href="#services" class="hover:text-blue-700 transition-colors">Services</a>
+                <a href="#projects" class="hover:text-blue-700 transition-colors">Projects</a>
+                <a href="#why-us" class="hover:text-blue-700 transition-colors">Why Us</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="tel:0890000000" class="hidden sm:flex items-center gap-2 font-bold text-blue-700">
+                    <i class="fas fa-phone"></i> (08) 9444 0000
+                </a>
+                <a href="#quote" class="bg-blue-700 text-white px-6 py-3 rounded-full font-semibold text-sm hover:bg-blue-800 transition-all shadow-lg hover:shadow-blue-200">
+                    GET FREE QUOTE
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-screen flex items-center justify-center text-white text-center px-4 hero-gradient">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-sm font-medium mb-6 animate-blur-up" style="animation-delay: 0.1s">
+                    <span class="flex h-2 w-2 rounded-full bg-green-400"></span>
+                    Available for Emergency Repairs in Perth North & South
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6 animate-blur-up" style="animation-delay: 0.3s">
+                    Perth’s Trusted <br/><span class="text-blue-400">Roofing Specialists</span>
+                </h1>
+                <p class="text-xl md:text-2xl font-light text-white/90 mb-10 max-w-2xl mx-auto animate-blur-up" style="animation-delay: 0.5s">
+                    20+ Years Experience in Roof Restorations, New Colorbond Installs, and Expert Repairs. Built for the WA Climate.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-blur-up" style="animation-delay: 0.7s">
+                    <a href="#quote" class="w-full sm:w-64 bg-blue-600 hover:bg-blue-500 text-white px-8 py-5 rounded-full text-lg font-bold transition-all shadow-xl flex items-center justify-center gap-2">
+                        Get Your Free Quote <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:0894440000" class="w-full sm:w-64 bg-white text-slate-900 px-8 py-5 rounded-full text-lg font-bold transition-all flex items-center justify-center gap-2">
+                        <i class="fas fa-phone"></i> Call Specialists
+                    </a>
+                </div>
+                
+                <!-- Trust Badges -->
+                <div class="mt-16 flex flex-wrap justify-center gap-8 opacity-70 grayscale invert animate-blur-up" style="animation-delay: 0.9s">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3c/Master_Builders_Australia_logo.svg/1200px-Master_Builders_Australia_logo.svg.png" alt="Master Builders" class="h-10">
+                    <img src="https://www.dulux.com.au/content/dam/dulux/logos/dulux-logo.svg" alt="Dulux Accredited" class="h-10">
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof Bar -->
+        <div class="bg-white py-6 border-b">
+            <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-center gap-8 text-center">
+                <div class="flex items-center gap-2">
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span class="font-bold">4.9/5 Google Rating</span>
+                </div>
+                <div class="h-4 w-[1px] bg-gray-200 hidden md:block"></div>
+                <p class="text-gray-600 italic">"The best roof restoration in Subiaco. Quick, clean, and professional." - <strong>Sarah M.</strong></p>
+            </div>
+        </div>
+
+        <!-- Services Grid -->
+        <section id="services" class="py-24 max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Our Premium Services</h2>
+                <div class="h-1.5 w-20 bg-blue-700 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all border border-gray-100">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1628413993904-92ec03007050?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition-transform duration-500" alt="Roof Restoration">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3">Full Roof Restoration</h3>
+                        <p class="text-gray-600 mb-6">Clean, repair, and coat. We specialize in making old tile roofs look and perform like new.</p>
+                        <a href="#" class="text-blue-700 font-bold flex items-center gap-2">Learn More <i class="fas fa-chevron-right text-xs"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all border border-gray-100">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1622322062681-3069e26a237a?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition-transform duration-500" alt="Colorbond Roofing">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3">Colorbond Specialist</h3>
+                        <p class="text-gray-600 mb-6">Upgrade to Australia's favorite steel roofing. Stylish, durable, and perfect for Perth sun.</p>
+                        <a href="#" class="text-blue-700 font-bold flex items-center gap-2">Learn More <i class="fas fa-chevron-right text-xs"></i></a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all border border-gray-100">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1516592653443-463205726207?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover transition-transform duration-500" alt="Roof Gutters">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3">Gutters & Downpipes</h3>
+                        <p class="text-gray-600 mb-6">Prepare for the winter rains with high-capacity gutter systems and leaf protection.</p>
+                        <a href="#" class="text-blue-700 font-bold flex items-center gap-2">Learn More <i class="fas fa-chevron-right text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us / Manifesto -->
+        <section id="why-us" class="bg-slate-900 py-24 text-white overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-8">Why Perth Homeowners <br/>Trust Us.</h2>
+                    <ul class="space-y-6">
+                        <li class="flex gap-4">
+                            <div class="shrink-0 h-10 w-10 bg-blue-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold">Dulux Accredited Painters</h4>
+                                <p class="text-white/60 text-sm">We use only premium materials with a 15-year product warranty.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <div class="shrink-0 h-10 w-10 bg-blue-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold">Fully Insured & Licensed</h4>
+                                <p class="text-white/60 text-sm">Peace of mind with comprehensive public liability and workers comp.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <div class="shrink-0 h-10 w-10 bg-blue-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-user-friends"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold">100% Local Family Business</h4>
+                                <p class="text-white/60 text-sm">Not a franchise. You deal directly with the owners from start to finish.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1505691938895-1758d7eaa511?auto=format&fit=crop&q=80&w=1000" class="rounded-3xl shadow-2xl" alt="Perth Home">
+                    <div class="absolute -bottom-8 -left-8 bg-blue-700 p-8 rounded-2xl hidden md:block">
+                        <span class="text-4xl font-bold block">15 Year</span>
+                        <span class="text-sm uppercase tracking-widest">Workmanship Guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before/After Gallery -->
+        <section id="projects" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Latest Transformations</h2>
+                <p class="text-gray-500 italic">Recent projects across Duncraig, Fremantle, and Joondalup.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                <div class="space-y-4">
+                    <div class="relative rounded-2xl overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=800" class="w-full grayscale group-hover:grayscale-0 transition-all duration-700" alt="Before">
+                        <span class="absolute top-4 left-4 bg-black/50 text-white px-3 py-1 rounded-md text-xs uppercase">Before</span>
+                    </div>
+                    <div class="relative rounded-2xl overflow-hidden border-4 border-blue-600">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800" class="w-full" alt="After">
+                        <span class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-md text-xs uppercase font-bold">After Restoration</span>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-center">
+                    <h3 class="text-3xl font-bold mb-4">Full Restoration <br/>in Cottesloe</h3>
+                    <p class="text-gray-600 mb-6">This client had severe moss growth and cracked tiles. We performed a high-pressure clean, re-bedded all ridge caps, and applied a 3-coat Dulux Acratex system in 'Deep Ocean'.</p>
+                    <div class="flex items-center gap-4">
+                        <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-bold">5 Days Completion</span>
+                        <span class="bg-gray-100 text-gray-700 px-4 py-2 rounded-full text-sm font-bold">Terracotta Tiles</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="quote" class="py-24 bg-blue-700 text-white text-center">
+            <div class="max-w-3xl mx-auto px-4">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to protect your home?</h2>
+                <p class="text-xl text-blue-100 mb-10">Get a fixed-price quote within 24 hours. No sales pressure, just expert advice.</p>
+                <form class="bg-white p-2 rounded-full flex flex-col md:flex-row gap-2 shadow-2xl max-w-xl mx-auto">
+                    <input type="text" placeholder="Your Phone Number" class="flex-1 px-6 py-4 rounded-full text-gray-900 outline-none">
+                    <button class="bg-blue-600 hover:bg-blue-500 px-8 py-4 rounded-full font-bold transition-all uppercase tracking-widest text-sm">
+                        Request Callback
+                    </button>
+                </form>
+                <p class="mt-6 text-sm text-blue-200">Or call us directly at <strong>(08) 9444 0000</strong></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8 text-sm text-gray-500">
+            <div class="flex items-center gap-2">
+                <span class="font-bold text-gray-900">PERTH ELITE ROOFING</span>
+                <span>© 2024</span>
+            </div>
+            <div class="flex gap-8">
+                <a href="#" class="hover:text-blue-700">Terms</a>
+                <a href="#" class="hover:text-blue-700">Privacy</a>
+                <a href="#" class="hover:text-blue-700">ABN: 12 345 678 910</a>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="h-10 w-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-100 hover:text-blue-700 transition-all"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="h-10 w-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-100 hover:text-blue-700 transition-all"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Call CTA -->
+    <div class="md:hidden fixed bottom-6 right-6 z-50">
+        <a href="tel:0894440000" class="bg-blue-700 text-white h-16 w-16 rounded-full shadow-2xl flex items-center justify-center animate-bounce">
+            <i class="fas fa-phone fa-lg"></i>
+        </a>
+    </div>
+
+</body>
+</html>
